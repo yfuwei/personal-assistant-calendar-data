@@ -1,0 +1,78 @@
+{
+  "format": "personal-assistant.cn-holidays",
+  "formatVersion": 1,
+  "publishedAt": "2026-12-10T11:59:01Z",
+  "yearCount": 1,
+  "packs": [
+    {
+      "year": 2027,
+      "revision": 1,
+      "version": "cn-2027-v1",
+      "complete": true,
+      "source": {
+        "title": "国务院办公厅关于2027年部分节假日安排的通知",
+        "document": "国办发明电〔2026〕10号",
+        "issued": "2026-11-05",
+        "issuer": "国务院办公厅",
+        "url": "https://www.gov.cn/zhengce/zhengceku/202611/content_7085102.htm",
+        "referenceUrl": "https://www.gov.cn/zhengce/zhengceku/202611/content_7085102.htm"
+      },
+      "counts": {
+        "restDays": 29,
+        "workDays": 5
+      },
+      "holidays": [
+        {
+          "name": "元旦",
+          "start": "2027-01-01",
+          "end": "2027-01-03",
+          "workdays": []
+        },
+        {
+          "name": "春节",
+          "start": "2027-02-05",
+          "end": "2027-02-13",
+          "workdays": [
+            "2027-01-31",
+            "2027-02-14"
+          ]
+        },
+        {
+          "name": "清明节",
+          "start": "2027-04-03",
+          "end": "2027-04-05",
+          "workdays": []
+        },
+        {
+          "name": "劳动节",
+          "start": "2027-05-01",
+          "end": "2027-05-05",
+          "workdays": [
+            "2027-05-08"
+          ]
+        },
+        {
+          "name": "端午节",
+          "start": "2027-06-09",
+          "end": "2027-06-09",
+          "workdays": []
+        },
+        {
+          "name": "中秋节",
+          "start": "2027-09-15",
+          "end": "2027-09-15",
+          "workdays": []
+        },
+        {
+          "name": "国庆节",
+          "start": "2027-10-01",
+          "end": "2027-10-07",
+          "workdays": [
+            "2027-09-26",
+            "2027-10-09"
+          ]
+        }
+      ]
+    }
+  ]
+}
