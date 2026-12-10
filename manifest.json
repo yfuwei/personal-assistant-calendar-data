@@ -1,7 +1,7 @@
 {
   "format": "personal-assistant.cn-holidays.manifest",
   "formatVersion": 1,
-  "publishedAt": "2026-10-20T00:00:00Z",
+  "publishedAt": "2026-12-10T11:59:01Z",
   "years": [
     {
       "year": 2026,
@@ -10,6 +10,14 @@
       "path": "years/2026-v1.json",
       "sha256": "f5b5bd601110c45fa60c86181544b48303e33f7b0ddd07c952f2f5d17fd91b98",
       "bytes": 1950
+    },
+    {
+      "year": 2027,
+      "revision": 1,
+      "version": "cn-2027-v1",
+      "path": "years/2027-v1.json",
+      "sha256": "73e8e08aedab3d1f01ff0b1bc8b202ab0d2c54febe69465c3db4ee1854df6bb1",
+      "bytes": 1904
     }
   ]
 }
